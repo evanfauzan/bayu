@@ -1,18 +1,831 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Bayu</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio resmi Bayu Waldandi — TikTok Content Creator, Short-Form Storyteller & Brand Collaborator. Lihat showreel, statistik audiens, rate card, dan ajukan kolaborasi.">
+  <meta name="theme-color" content="#09090b">
+  <title>Bayu Waldandi — TikTok Content Creator &amp; Brand Storyteller</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header style="background-color: blue; color: white; text-align: center; padding: 10px;">
-        <h1>Portfolio Bayu</h1>
-        <p>Halo saya Bayu</p>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
 
-    </header>
-    <div class="container">
-        <p>Selamat datang di portfolio saya!</p>
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Bayu Waldandi — Kembali ke atas">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+            <path d="M16.5 3v9.2a4.3 4.3 0 1 1-3.2-4.15V10.6a1.8 1.8 0 1 0 1.2 1.7V3h2c.3 1.9 1.6 3.3 3.5 3.6v2.1a5.6 5.6 0 0 1-3.5-1.2Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">BAYU<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#statistik">Statistik</a></li>
+          <li><a href="#konten">Showreel</a></li>
+          <li><a href="#paket">Rate Card</a></li>
+          <li><a href="#proses">Proses</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Ubah tema warna"
+          aria-pressed="false"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+
+        <a href="#kolaborasi" class="btn btn-primary btn-sm desktop-cta">
+          Ajukan Collab
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-open"
+          aria-label="Buka menu navigasi"
+          aria-controls="mobile-nav-dialog"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
     </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (Native Modal Dialog) -->
+  <dialog id="mobile-nav-dialog" class="mobile-drawer" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="drawer-inner">
+      <div class="drawer-header">
+        <h1 id="mobile-nav-title" class="drawer-title">Menu Navigasi</h1>
+        <form method="dialog">
+          <button type="submit" class="icon-btn" aria-label="Tutup menu">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+      <nav aria-label="Navigasi seluler">
+        <ul class="drawer-links">
+          <li><a href="#statistik" class="drawer-link">Statistik &amp; Audiens</a></li>
+          <li><a href="#konten" class="drawer-link">Showreel TikTok</a></li>
+          <li><a href="#paket" class="drawer-link">Paket &amp; Rate Card</a></li>
+          <li><a href="#proses" class="drawer-link">Alur Produksi</a></li>
+          <li><a href="#faq" class="drawer-link">FAQ Kolaborasi</a></li>
+          <li><a href="#kolaborasi" class="drawer-link drawer-cta">Ajukan Kolaborasi</a></li>
+        </ul>
+      </nav>
+      <div class="drawer-footer">
+        <p class="drawer-handle">@bayuwaldandi</p>
+        <p class="drawer-sub">Jakarta, Indonesia • Open for Brand Deals</p>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open for Brand Deals &amp; Endorse 2026</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            Bayu Waldandi — Bikin Konten yang <span class="text-gradient">Nempel di FYP</span>.
+          </h1>
+
+          <p class="hero-lead">
+            TikTok Content Creator &amp; Short-Form Storyteller berbasis di Jakarta. Membantu brand tampil natural lewat <em>hook</em> tajam, visual sinematik, dan storytelling yang menggerakkan audiens Gen-Z &amp; Milenial.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#kolaborasi" class="btn btn-primary btn-lg">
+              Mulai Kolaborasi
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#konten" class="btn btn-secondary btn-lg">
+              Lihat Showreel
+            </a>
+          </div>
+
+          <dl class="hero-metrics" aria-label="Ringkasan pencapaian TikTok">
+            <div class="hero-metric-item">
+              <dt>Followers TikTok</dt>
+              <dd data-count="485" data-suffix="K+">485K+</dd>
+            </div>
+            <div class="hero-metric-item">
+              <dt>Total Organik Views</dt>
+              <dd data-count="62" data-suffix="M+">62M+</dd>
+            </div>
+            <div class="hero-metric-item">
+              <dt>Avg. Engagement</dt>
+              <dd data-count="8.4" data-decimals="1" data-suffix="%">8.4%</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Creator Vertical Phone Showcase -->
+        <div class="hero-visual">
+          <div class="phone-frame">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <img
+              src="assets/bayu-hero.jpg"
+              alt="Potret studio Bayu Waldandi, kreator konten TikTok, memegang kamera dengan pencahayaan neon cyan dan magenta"
+              width="768"
+              height="1024"
+              fetchpriority="high"
+              class="phone-image"
+            >
+            <div class="phone-overlay">
+              <div class="phone-top-bar">
+                <span class="fyp-badge">For You • Live Creator</span>
+              </div>
+
+              <div class="phone-bottom">
+                <div class="phone-caption">
+                  <p class="phone-handle">@bayuwaldandi <span class="verified-badge" aria-label="Kreator terverifikasi">✓</span></p>
+                  <p class="phone-desc">POV: 3 detik pertama yang bikin audiens berhenti scroll 🔥 #TikTokCreator #BrandStorytelling</p>
+                  <div class="phone-audio" aria-hidden="true">
+                    <span class="audio-bars"><i></i><i></i><i></i><i></i></span>
+                    <span>Original Sound — Bayu Waldandi</span>
+                  </div>
+                </div>
+
+                <ul class="phone-actions" aria-label="Statistik interaksi contoh konten">
+                  <li>
+                    <span class="phone-action-icon" aria-hidden="true">♥</span>
+                    <span>312K</span>
+                  </li>
+                  <li>
+                    <span class="phone-action-icon" aria-hidden="true">💬</span>
+                    <span>4.2K</span>
+                  </li>
+                  <li>
+                    <span class="phone-action-icon" aria-hidden="true">🔖</span>
+                    <span>28.9K</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-card floating-card--top" aria-hidden="true">
+            <span class="floating-label">Avg. 3s Hook Retention</span>
+            <strong class="floating-value">76.4%</strong>
+          </div>
+
+          <div class="floating-card floating-card--bottom" aria-hidden="true">
+            <span class="floating-label">Brand Campaigns</span>
+            <strong class="floating-value">120+ Selesai</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Categories Marquee with Accessible Pause/Play Control -->
+    <section class="marquee-section" aria-label="Kategori dan partner kolaborasi brand">
+      <div class="container marquee-header">
+        <p class="marquee-label">Dipercaya oleh 120+ Brand &amp; Agensi di Berbagai Industri</p>
+        <button
+          type="button"
+          class="marquee-toggle"
+          id="marquee-toggle"
+          aria-controls="brand-marquee-track"
+        >
+          Jeda Animasi
+        </button>
+      </div>
+
+      <div class="marquee-viewport">
+        <div class="marquee-track" id="brand-marquee-track">
+          <ul class="marquee-list">
+            <li>Kopi Nusantara Co.</li>
+            <li>Aether Audio ID</li>
+            <li>Lumina Skincare</li>
+            <li>UrbanFit Apparel</li>
+            <li>Veloce Tech Gear</li>
+            <li>NusaPay Digital</li>
+            <li>Karya Studio Lab</li>
+            <li>Sora Lifestyle</li>
+          </ul>
+          <ul class="marquee-list" aria-hidden="true">
+            <li>Kopi Nusantara Co.</li>
+            <li>Aether Audio ID</li>
+            <li>Lumina Skincare</li>
+            <li>UrbanFit Apparel</li>
+            <li>Veloce Tech Gear</li>
+            <li>NusaPay Digital</li>
+            <li>Karya Studio Lab</li>
+            <li>Sora Lifestyle</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audience & Creator Insights (Bento Grid) -->
+    <section class="section" id="statistik" aria-labelledby="stats-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Data &amp; Performa Audiens</p>
+          <h2 id="stats-heading" class="section-title">Angka Nyata di Balik Setiap Konten</h2>
+          <p class="section-desc">
+            Bukan sekadar viral sesaat—setiap kampanye dirancang berbasis retensi, relevansi audiens Indonesia, dan konversi yang terukur.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-card--highlight reveal">
+            <p class="bento-label">Rata-Rata Views / Video</p>
+            <p class="bento-big-number">420K+</p>
+            <p class="bento-note">Konsisten masuk FYP organik dalam 24 jam pertama tanpa boost iklan berbayar.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <p class="bento-label">Demografi Usia Audiens</p>
+            <ul class="bar-chart" aria-label="Distribusi usia penonton">
+              <li>
+                <div class="bar-meta"><span>18 – 24 Tahun</span><strong>54%</strong></div>
+                <div class="bar-track"><span class="bar-fill bar-fill--cyan" style="--bar-width: 54%;"></span></div>
+              </li>
+              <li>
+                <div class="bar-meta"><span>25 – 34 Tahun</span><strong>33%</strong></div>
+                <div class="bar-track"><span class="bar-fill bar-fill--pink" style="--bar-width: 33%;"></span></div>
+              </li>
+              <li>
+                <div class="bar-meta"><span>35+ Tahun</span><strong>13%</strong></div>
+                <div class="bar-track"><span class="bar-fill bar-fill--muted" style="--bar-width: 13%;"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="bento-card reveal">
+            <p class="bento-label">Kota Teratas &amp; Gender</p>
+            <div class="split-stats">
+              <div>
+                <p class="mini-label">Top Lokasi</p>
+                <ol class="city-list">
+                  <li><span>Jabodetabek</span><span>41%</span></li>
+                  <li><span>Bandung</span><span>18%</span></li>
+                  <li><span>Surabaya</span><span>14%</span></li>
+                  <li><span>Yogyakarta &amp; Bali</span><span>12%</span></li>
+                </ol>
+              </div>
+              <div class="gender-box">
+                <p class="mini-label">Split Audiens</p>
+                <p class="gender-ratio">58% Pria • 42% Wanita</p>
+                <div class="ratio-bar" aria-hidden="true">
+                  <span style="width: 58%;"></span>
+                  <span style="width: 42%;"></span>
+                </div>
+                <p class="bento-note">Daya beli aktif untuk kategori tech, F&amp;B, fashion, dan aplikasi digital.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--wide reveal">
+            <div class="bento-wide-inner">
+              <div>
+                <p class="bento-label">Keunggulan Storytelling</p>
+                <h3 class="bento-subheading">Soft-Sell yang Terasa Seperti Rekomendasi Teman</h3>
+                <p class="bento-note">
+                  Audiens TikTok langsung skip iklan yang kaku. Format skrip Bayu memadukan komedi observasional, visual dinamis, dan pacing cepat agar pesan brand tersampaikan penuh sampai detik terakhir.
+                </p>
+              </div>
+              <ul class="pill-tags" aria-label="Niche konten utama">
+                <li>Tech &amp; Desk Setup</li>
+                <li>Urban Lifestyle</li>
+                <li>Comedy Skit</li>
+                <li>Product Storytelling</li>
+                <li>TikTok Shop Affiliate</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured TikTok Showreel Portfolio -->
+    <section class="section section-alt" id="konten" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow">Showreel &amp; Studi Kasus</p>
+            <h2 id="portfolio-heading" class="section-title">Konten Pilihan di TikTok</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter kategori konten TikTok">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Semua</button>
+            <button type="button" class="filter-btn" data-filter="tech" aria-pressed="false">Tech &amp; Gear</button>
+            <button type="button" class="filter-btn" data-filter="lifestyle" aria-pressed="false">Lifestyle</button>
+            <button type="button" class="filter-btn" data-filter="campaign" aria-pressed="false">Brand Campaign</button>
+            <button type="button" class="filter-btn" data-filter="bts" aria-pressed="false">Behind The Scene</button>
+          </div>
+        </div>
+
+        <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
+
+        <div class="reels-grid" id="reels-grid">
+          <!-- Reel 1 -->
+          <article class="reel-card reveal" data-category="tech campaign">
+            <button
+              type="button"
+              class="reel-trigger"
+              data-reel-id="reel-1"
+              aria-label="Lihat studi kasus: Setup Meja 3 Jutaan Rasa Studio Pro — 3.4 juta views"
+            >
+              <div class="reel-media">
+                <img
+                  src="assets/reel-tech.jpg"
+                  alt="Meja kerja kreator minimalis dengan keyboard mekanikal, mikrofon studio, dan lampu aksen cyan magenta"
+                  width="720"
+                  height="1280"
+                  loading="lazy"
+                >
+                <span class="reel-badge">Brand Campaign</span>
+                <span class="reel-play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l11.15-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z"/></svg>
+                </span>
+                <div class="reel-meta-overlay">
+                  <span class="reel-views">▶ 3.4M Views</span>
+                  <span class="reel-duration">00:48</span>
+                </div>
+              </div>
+              <div class="reel-body">
+                <h3 class="reel-title">Setup Meja 3 Jutaan Rasa Studio Pro</h3>
+                <p class="reel-client">Veloce Tech Gear • 11.2% ER</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Reel 2 -->
+          <article class="reel-card reveal" data-category="lifestyle campaign">
+            <button
+              type="button"
+              class="reel-trigger"
+              data-reel-id="reel-2"
+              aria-label="Lihat studi kasus: 24 Jam Ngopi &amp; Bikin Konten di Blok M — 2.1 juta views"
+            >
+              <div class="reel-media">
+                <img
+                  src="assets/reel-lifestyle.jpg"
+                  alt="Suasana sore di kafe perkotaan dengan es kopi dan headphone modern berlatar lampu kota"
+                  width="720"
+                  height="1280"
+                  loading="lazy"
+                >
+                <span class="reel-badge">Lifestyle</span>
+                <span class="reel-play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l11.15-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z"/></svg>
+                </span>
+                <div class="reel-meta-overlay">
+                  <span class="reel-views">▶ 2.1M Views</span>
+                  <span class="reel-duration">00:55</span>
+                </div>
+              </div>
+              <div class="reel-body">
+                <h3 class="reel-title">24 Jam Ngopi &amp; Bikin Konten di Blok M</h3>
+                <p class="reel-client">Kopi Nusantara Co. • 9.6% ER</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Reel 3 -->
+          <article class="reel-card reveal" data-category="bts tech">
+            <button
+              type="button"
+              class="reel-trigger"
+              data-reel-id="reel-3"
+              aria-label="Lihat studi kasus: Rahasia Lighting 2 Lampu Biar Video Crisp — 1.9 juta views"
+            >
+              <div class="reel-media">
+                <img
+                  src="assets/reel-studio.jpg"
+                  alt="Di balik layar setup produksi video vertikal dengan softbox, kamera, dan pencahayaan studio"
+                  width="720"
+                  height="1280"
+                  loading="lazy"
+                >
+                <span class="reel-badge">Behind The Scene</span>
+                <span class="reel-play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l11.15-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z"/></svg>
+                </span>
+                <div class="reel-meta-overlay">
+                  <span class="reel-views">▶ 1.9M Views</span>
+                  <span class="reel-duration">00:42</span>
+                </div>
+              </div>
+              <div class="reel-body">
+                <h3 class="reel-title">Rahasia Lighting 2 Lampu Biar Video Crisp</h3>
+                <p class="reel-client">Creator Tutorial • 14.1% Saves</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Reel 4 -->
+          <article class="reel-card reveal" data-category="campaign lifestyle">
+            <button
+              type="button"
+              class="reel-trigger"
+              data-reel-id="reel-4"
+              aria-label="Lihat studi kasus: POV Belanja Cashless Tanpa Drama Antri — 4.8 juta views"
+            >
+              <div class="reel-media">
+                <img
+                  src="assets/bayu-hero.jpg"
+                  alt="Bayu Waldandi dalam cuplikan kampanye storytelling kreatif bergaya neon"
+                  width="768"
+                  height="1024"
+                  loading="lazy"
+                  class="crop-top"
+                >
+                <span class="reel-badge">Viral Skit</span>
+                <span class="reel-play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l11.15-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z"/></svg>
+                </span>
+                <div class="reel-meta-overlay">
+                  <span class="reel-views">▶ 4.8M Views</span>
+                  <span class="reel-duration">00:39</span>
+                </div>
+              </div>
+              <div class="reel-body">
+                <h3 class="reel-title">POV: Belanja Cashless Tanpa Drama Antri</h3>
+                <p class="reel-client">NusaPay Digital • 18K Klik Link</p>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Rate Card Packages -->
+    <section class="section" id="paket" aria-labelledby="packages-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Layanan &amp; Rate Card</p>
+          <h2 id="packages-heading" class="section-title">Pilih Format Kolaborasi yang Tepat</h2>
+          <p class="section-desc">
+            Fleksibel untuk kebutuhan awareness, peluncuran produk baru, hingga performa konversi TikTok Shop.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <p class="pricing-tier">Starter</p>
+            <h3 class="pricing-name">Soft-Sell Integration</h3>
+            <p class="pricing-price">Rp 4,5 Jt <span>/ video</span></p>
+            <p class="pricing-desc">Integrasi produk natural di dalam konten storytelling organik Bayu.</p>
+            <ul class="pricing-features">
+              <li>1x TikTok Video (45–60 detik, 4K 60fps)</li>
+              <li>Riset hook &amp; penulisan skrip kreatif</li>
+              <li>1x revisi minor sebelum tayang</li>
+              <li>Pin komentar + tautan keranjang kuning / bio</li>
+            </ul>
+            <button type="button" class="btn btn-secondary btn-block select-package-btn" data-package="Soft-Sell Integration">
+              Pilih Paket Ini
+            </button>
+          </article>
+
+          <article class="pricing-card pricing-card--featured reveal">
+            <span class="popular-tag">Paling Diminati Brand</span>
+            <p class="pricing-tier">Signature</p>
+            <h3 class="pricing-name">Dedicated Brand Video</h3>
+            <p class="pricing-price">Rp 8,5 Jt <span>/ video</span></p>
+            <p class="pricing-desc">Konten 100% fokus pada produk Anda dengan konsep sinematik &amp; retensi tinggi.</p>
+            <ul class="pricing-features">
+              <li>1x Dedicated TikTok Video + Cross-post IG Reels</li>
+              <li>Konsep storyboard &amp; 2 opsi hook pembuka</li>
+              <li>2x revisi editing &amp; color grading pro</li>
+              <li>Spark Ads Code aktif 30 hari</li>
+              <li>Laporan performa lengkap H+7</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-block select-package-btn" data-package="Dedicated Brand Video">
+              Pilih Paket Ini
+            </button>
+          </article>
+
+          <article class="pricing-card reveal">
+            <p class="pricing-tier">Growth Bundle</p>
+            <h3 class="pricing-name">Campaign 3x Series</h3>
+            <p class="pricing-price">Rp 21 Jt <span>/ 3 video</span></p>
+            <p class="pricing-desc">Paket kampanye berseri untuk membangun recall kuat selama peluncuran produk.</p>
+            <ul class="pricing-features">
+              <li>3x Dedicated Video (Teaser, Review, Skit)</li>
+              <li>Cross-post IG Reels &amp; YouTube Shorts</li>
+              <li>Usage rights iklan (Spark Ads) 60 hari</li>
+              <li>Prioritas jadwal produksi &amp; laporan mingguan</li>
+            </ul>
+            <button type="button" class="btn btn-secondary btn-block select-package-btn" data-package="Campaign 3x Series">
+              Pilih Paket Ini
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Creative Workflow & Testimonials -->
+    <section class="section section-alt" id="proses" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Alur Kerja Profesional</p>
+          <h2 id="process-heading" class="section-title">Dari Brief Sampai FYP dalam 5 Hari Kerja</h2>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step reveal">
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Brief &amp; Riset Hook</h3>
+            <p>Membedah USP brand, target audiens, dan merancang 3 detik pertama yang langsung memancing rasa penasaran.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>Produksi &amp; Editing</h3>
+            <p>Syuting menggunakan kamera mirrorless, audio jernih, pacing dinamis, serta subtitle visual yang enak dibaca.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>Review, Tayang &amp; Report</h3>
+            <p>Preview draft sebelum upload, optimasi jam tayang + caption, lalu pengiriman laporan metrik transparan.</p>
+          </li>
+        </ol>
+
+        <div class="testimonials-grid" aria-label="Testimoni klien dan brand">
+          <figure class="testimonial-card reveal">
+            <blockquote>
+              <p>"Video kolaborasi bareng Bayu jadi konten dengan CTR tertinggi di kuartal kemarin. Skripnya natural banget, kolom komentar langsung ramai tanya produk."</p>
+            </blockquote>
+            <figcaption>
+              <strong>Nadia Kusuma</strong> — Brand Manager, Veloce Tech Gear
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial-card reveal">
+            <blockquote>
+              <p>"Komunikatif, tepat waktu, dan ngerti banget algoritma TikTok. Dalam 48 jam video kami tembus 2 juta views organik tanpa perlu boost iklan."</p>
+            </blockquote>
+            <figcaption>
+              <strong>Raka Pratama</strong> — Campaign Lead, Kopi Nusantara Co.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Native Exclusive Accordion FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="container container-narrow">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Pertanyaan Umum</p>
+          <h2 id="faq-heading" class="section-title">FAQ Kolaborasi</h2>
+        </div>
+
+        <section class="faq-list" aria-labelledby="faq-heading">
+          <details name="creator-faq" open>
+            <summary>Berapa lama proses produksi dari produk diterima hingga tayang?</summary>
+            <div class="faq-answer">
+              <p>Rata-rata 4–5 hari kerja sejak produk tiba dan konsep skrip disetujui. Tersedia opsi pengerjaan cepat (express 48 jam) untuk kebutuhan kampanye mendesak.</p>
+            </div>
+          </details>
+
+          <details name="creator-faq">
+            <summary>Apakah tersedia kode Spark Ads untuk dijalankan sebagai iklan brand?</summary>
+            <div class="faq-answer">
+              <p>Ya! Paket Dedicated Brand Video sudah termasuk Spark Ads code selama 30 hari, dan bisa diperpanjang hingga 90 hari atau whitelisting penuh sesuai kebutuhan agensi.</p>
+            </div>
+          </details>
+
+          <details name="creator-faq">
+            <summary>Apakah Bayu menerima produksi konten UGC (tanpa upload di akun pribadi)?</summary>
+            <div class="faq-answer">
+              <p>Tentu. Jika brand hanya membutuhkan aset video vertikal siap iklan (UGC) untuk akun resmi brand, silakan pilih opsi UGC / Custom di formulir kolaborasi di bawah.</p>
+            </div>
+          </details>
+
+          <details name="creator-faq">
+            <summary>Bagaimana sistem pembayaran dan penerbitan invoice?</summary>
+            <div class="faq-answer">
+              <p>Pembayaran DP 50% dilakukan saat konfirmasi slot &amp; skrip, lalu pelunasan 50% setelah draft final disetujui sebelum tayang. Invoice resmi &amp; NPWP tersedia untuk perusahaan/agensi.</p>
+            </div>
+          </details>
+        </section>
+      </div>
+    </section>
+
+    <!-- Collaboration & Inquiry Form -->
+    <section class="section section-alt" id="kolaborasi" aria-labelledby="collab-heading">
+      <div class="container collab-grid">
+        <div class="collab-info">
+          <p class="eyebrow">Mulai Proyek Bareng</p>
+          <h2 id="collab-heading" class="section-title">Siap Bikin Kampanye Berikutnya Viral?</h2>
+          <p class="section-desc">
+            Isi detail singkat kampanye Anda. Tim manajemen Bayu akan membalas maksimal dalam 1x24 jam kerja beserta media kit PDF lengkap.
+          </p>
+
+          <ul class="contact-cards">
+            <li>
+              <span class="contact-label">Email Manajemen</span>
+              <a href="mailto:collab@bayuwaldandi.id">collab@bayuwaldandi.id</a>
+            </li>
+            <li>
+              <span class="contact-label">TikTok Resmi</span>
+              <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">@bayuwaldandi</a>
+            </li>
+            <li>
+              <span class="contact-label">Lokasi Studio</span>
+              <span>Jakarta Selatan, Indonesia</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="collab-form-wrap">
+          <form id="collab-form" class="collab-form" action="#kolaborasi" method="POST" novalidate aria-labelledby="collab-heading">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sender-name">Nama Lengkap <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  autocomplete="name"
+                  enterkeyhint="next"
+                  required
+                  minlength="2"
+                  placeholder="Contoh: Dina Rahmawati"
+                  aria-describedby="sender-name-err"
+                >
+                <span class="field-error" id="sender-name-err" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="brand-name">Nama Brand / Agensi <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="brand-name"
+                  name="organization"
+                  autocomplete="organization"
+                  enterkeyhint="next"
+                  required
+                  placeholder="Contoh: Lumina Skincare"
+                  aria-describedby="brand-name-err"
+                >
+                <span class="field-error" id="brand-name-err" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email">Email Bisnis <span aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="sender-email"
+                name="email"
+                inputmode="email"
+                autocomplete="email"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+                enterkeyhint="next"
+                required
+                placeholder="nama@perusahaan.com"
+                aria-describedby="sender-email-err"
+              >
+              <span class="field-error" id="sender-email-err" aria-live="polite"></span>
+            </div>
+
+            <fieldset class="package-fieldset">
+              <legend>Pilih Paket Kolaborasi <span aria-hidden="true">*</span></legend>
+              <div class="radio-grid">
+                <div class="radio-option">
+                  <input type="radio" id="pkg-softsell" name="package" value="Soft-Sell Integration" required>
+                  <label for="pkg-softsell">Soft-Sell Integration</label>
+                </div>
+                <div class="radio-option">
+                  <input type="radio" id="pkg-dedicated" name="package" value="Dedicated Brand Video" checked required>
+                  <label for="pkg-dedicated">Dedicated Brand Video</label>
+                </div>
+                <div class="radio-option">
+                  <input type="radio" id="pkg-bundle" name="package" value="Campaign 3x Series" required>
+                  <label for="pkg-bundle">Campaign 3x Series</label>
+                </div>
+                <div class="radio-option">
+                  <input type="radio" id="pkg-ugc" name="package" value="UGC / Custom Brief" required>
+                  <label for="pkg-ugc">UGC / Custom Brief</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="form-group">
+              <label for="campaign-brief">Brief Singkat &amp; Target Jadwal <span aria-hidden="true">*</span></label>
+              <textarea
+                id="campaign-brief"
+                name="brief"
+                rows="4"
+                required
+                minlength="15"
+                placeholder="Ceritakan produk, tujuan kampanye, dan perkiraan tanggal tayang..."
+                aria-describedby="campaign-brief-help campaign-brief-err"
+              ></textarea>
+              <span class="field-hint" id="campaign-brief-help">Minimal 15 karakter agar kami bisa menyiapkan konsep awal.</span>
+              <span class="field-error" id="campaign-brief-err" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-btn">
+                Kirim Brief Kolaborasi
+              </button>
+            </div>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-name">BAYU WALDANDI<span class="brand-dot">.</span></span>
+        </a>
+        <p>TikTok Content Creator &amp; Short-Form Storyteller.</p>
+      </div>
+
+      <ul class="social-links" aria-label="Tautan media sosial">
+        <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube Shorts</a></li>
+        <li><a href="mailto:collab@bayuwaldandi.id">Email</a></li>
+      </ul>
+
+      <p class="footer-copy">© 2026 Bayu Waldandi. Dibuat dengan penuh perhatian pada detail &amp; performa.</p>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog for TikTok Reel Case Study -->
+  <dialog id="reel-modal" class="reel-modal" closedby="any" aria-labelledby="modal-reel-title">
+    <div class="modal-layout">
+      <div class="modal-media">
+        <img id="modal-reel-img" src="assets/reel-tech.jpg" alt="" width="720" height="1280">
+        <span class="modal-badge" id="modal-reel-badge">Brand Campaign</span>
+      </div>
+
+      <div class="modal-content">
+        <div class="modal-header">
+          <p class="eyebrow" id="modal-reel-client">Klien</p>
+          <form method="dialog">
+            <button type="submit" class="icon-btn" aria-label="Tutup pratinjau studi kasus" autofocus>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M18 6 6 18M6 6l12 12"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <h1 id="modal-reel-title" class="modal-title">Judul Konten</h1>
+        <p id="modal-reel-summary" class="modal-summary"></p>
+
+        <dl class="modal-stats" id="modal-reel-stats"></dl>
+
+        <div class="modal-hook-box">
+          <p class="mini-label">3-Second Hook Strategy</p>
+          <p id="modal-reel-hook"></p>
+        </div>
+
+        <div class="modal-footer-actions">
+          <button type="button" class="btn btn-primary btn-block" id="modal-book-btn">
+            Buat Konten Seperti Ini
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
